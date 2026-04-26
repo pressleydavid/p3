@@ -1,2 +1,2 @@
-# p3
+# Final Project
 ST554 Final Project
